@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">   
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Contact Us</h2>
+        <div class="name">
+           <div class="first">
+             <label for="first-name" class="label">First-Name:</label>
+            <input type="text" id="first-name" name="name">
+            <span class="error" id="span1"></span>
+           </div>
+           <div class="second">
+             <label for="Second-name" class="label">Second-Name:</label>
+            <input type="text" id="Second-name" name="name">
+            <span class="error" id="span2"></span>
+           </div>
+        </div>
+        <div class="email">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <span class="error" id="span3"></span>
+    </div>
+    <div class="query">
+       <div class="general">
+         <input type="radio" id="query1" name="query" value="general">
+        <label for="query1">General Query</label>
+       </div>
+       <div class="support">
+         <input type="radio" id="query2" name="query" value="support">
+        <label for="query2">Support</label>
+       </div>
+       <span class="error" id="span4"></span>
+    </div>
+    <div class="message">
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea>
+    </div>
+    <div class="submit">
+        <input type="submit" value="Submit" id="submit-btn">
+    </div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
